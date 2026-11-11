@@ -1,4 +1,4 @@
-# waazzaaaaaaaaaaaaaaaaaaah⚡⚡⚡⚡⚡⚡⚡⚡⚡
+# waazzaaaaaaaaaaaaaaaaaaah⚡⚡⚡⚡⚡⚡⚡
 
 ## 🔭 What I'm working on right now
 
